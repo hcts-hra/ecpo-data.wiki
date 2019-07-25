@@ -41,6 +41,7 @@ We do not mark individual lines, sentences, etc, but paragraphs. A paragraph mus
             紙報之送寄益優包總照按券立號掛准特政郵華中<lb/>
             ◀號四廿字Ｃ證記登局部工界租共公▶<lb/>
             ◀號六十九百七千三第▶<lb/>
+            日三月三年八國民於刊創報本 厘四分貳幣國售張全兩日今 六期星 日二廿月四年捌拾貳國民華中<lb/>
         </p>
     </div>
 </fold>
