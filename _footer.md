@@ -1,0 +1,1 @@
+![](http://www.asia-europe.uni-heidelberg.de/fileadmin/templates/main/images/fp2_images/logo_cluster_fp2.png)
