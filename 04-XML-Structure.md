@@ -30,7 +30,18 @@ We do not mark individual lines, sentences, etc, but paragraphs. A paragraph mus
 ### Example
 
 ```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <fold xml:id="jb_3797_1939-04-23">
-
+    <div type="other">
+        <p>
+            報晶<lb/>
+            The Crystal<lb/>
+            發行人 A. L. Teodoro<lb/>
+            八二四三九話電 號九九二路口漢址館<lb/>
+            紙報之送寄益優包總照按券立號掛准特政郵華中<lb/>
+            ◀號四廿字Ｃ證記登局部工界租共公▶<lb/>
+            ◀號六十九百七千三第▶<lb/>
+        </p>
+    </div>
 </fold>
 ```
