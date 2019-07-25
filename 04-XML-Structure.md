@@ -14,7 +14,7 @@ Our schema uses X elements:
 -   `<lb/>` \(line break\)
 
 #### Fold
-All files must have a `<fold>` root element, with an `@xml:id` attribute with the source images file name as id.
+All files must have a `<fold>` root element, with an `@xml:id` attribute with the source images file name as id. There can not be any text contents directly in the `<fold>`
 
 #### Division
 We have four types of divisions which must be specified as `@type` attribute. You can nest divisions freely. But one division per segment should be the norm. 
@@ -26,3 +26,11 @@ We have four types of divisions which must be specified as `@type` attribute. Yo
 #### Paragraphs and Lines
 Line-breaks need to be encoded, whenever they occur in the document. 
 We do not mark individual lines, sentences, etc, but paragraphs. A paragraph must appear inside a `<div>` and you should use your own judgment where these begin or end. We want to capture the semantics of the contents, not the visual appearance of the layout. 
+
+### Example
+
+```xml
+<fold xml:id="jb_3797_1939-04-23">
+
+</fold>
+```
