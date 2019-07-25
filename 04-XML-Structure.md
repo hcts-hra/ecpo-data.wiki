@@ -18,9 +18,9 @@ All files must have a `<fold>` root element, with an `@xml:id` attribute with th
 
 #### Division
 We have four types of divisions which must be specified as `@type` attribute. You can nest divisions freely. But one division per segment should be the norm. 
--   column
--   dunno
--   dunno
+-   article
+-   image
+-   advert
 -   other
 
 #### Paragraphs and Lines
