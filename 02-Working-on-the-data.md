@@ -2,6 +2,16 @@
 
 Our transcription are stored in `xml` format. To edit xml files you might wish to use a special text editor, such as [atom](https://atom.io) \(free\) or [oxygenxml](https://www.oxygenxml.com) \(commercial\)
 
+Both editors will already warn you of structural errors in your xml files, as in the following example.
+
+```xml
+<p>漢字漢字漢字<lb/><p>
+<p>漢字漢字漢字<lb/></p>
+```
+
+Where a `/` is missing in the first line. 
+
+Once you push a branch to GitHub a TravisCI will run a more thorough test of your files. Pull Request need to pass all travis checks before they can get reviewed. It is your job as the one opening a Pull Request to ensure that they do. 
 
 ### Branches
 Please help everyone involved to keep the work flowing smoothly. Before creating a new working branch, check the names of other open branches to see if somebody is already doing what you were planning to do. In return, adapt a sensible name for your branch so others can see what you are doing, without having to check your files. If you want to, e.g. work on the issue for `july 19`. 
