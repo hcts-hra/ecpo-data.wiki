@@ -1,0 +1,28 @@
+### Validation
+
+We use a minimal markup schema, to create consistent representations of the texts. 
+The schema is located inside our repository.
+
+The schema is also used by travis to validate your files. If you wish to run the tests on your own computers before pushing changes to GitHub you need to consult the documentation for your editor of choice. There is likely going to be a button, or alternatively validation happens continuously during input. 
+
+### Basic Structure
+
+Our schema uses X elements:
+-   `<fold>`
+-   `<div>` \(division\)
+-   `<p>`  \(paragraph\) 
+-   `<lb/>` \(line break\)
+
+#### Fold
+All files must have a `<fold>` root element, with an `@xml:id` attribute with the source images file name as id.
+
+#### Division
+We have four types of divisions which must be specified as `@type` attribute. You can nest divisions freely. But one division per segment should be the norm. 
+-   column
+-   dunno
+-   dunno
+-   other
+
+#### Paragraphs and Lines
+Line-breaks need to be encoded, whenever they occur in the document. 
+We do not mark individual lines, sentences, etc, but paragraphs. A paragraph must appear inside a `<div>` and you should use your own judgment where these begin or end. We want to capture the semantics of the contents, not the visual appearance of the layout. 
