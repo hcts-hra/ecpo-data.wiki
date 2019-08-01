@@ -34,18 +34,29 @@ We do not mark individual lines, sentences, etc, but paragraphs. A paragraph mus
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/exc-asia-and-europe/ecpo/master/ecpo.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<!DOCTYPE ecpo [
+    <!ENTITY gaiji "&#xe111;">
+]>
 <fold xml:id="jb_3797_1939-04-23">
+    <!-- start page   -->
     <div type="other">
-        <p>
-            晶報<lb/>
-            The Crystal<lb/>
-            發行人 A. L. Teodoro<lb/>
-            館址漢口路二九九號 電話九三四二八<lb/>
-            中華郵政特准掛號立券按照總包優益寄送之報紙<lb/>
-            ◀公共租界工部局登記證Ｃ字廿四號▶<lb/>
-            ◀第三千七百九十六號▶<lb/>
-            中華民國貳拾捌年四月廿二日 星期六 今日兩全張售國幣貳分四厘 本報創刊於民國八年三月三日<lb/>
-        </p>
+        <div type="other"> 
+            <p>
+                晶報<lb/>
+                The Crystal<lb/>
+                發行人 A. L. Teodoro<lb/>
+                館址漢口路二九九號 電話九三四二八<lb/>
+                中華郵政特准掛號立券按照總包優益寄送之報紙<lb/>
+                ◀公共租界工部局登記證Ｃ字廿四號▶<lb/>
+                ◀第三千七百九十六號▶<lb/>
+                中華民國貳拾捌年四月廿二日 星期六 今日兩全張售國幣貳分四厘 本報創刊於民國八年三月三日<lb/>
+            </p> 
+        </div>
     </div>
+    
+    <!-- …   -->
+    
 </fold>
+
 ```
