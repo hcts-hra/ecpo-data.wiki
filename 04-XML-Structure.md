@@ -12,6 +12,7 @@ Our schema uses X elements:
 -   `<div>` \(division\)
 -   `<p>`  \(paragraph\) 
 -   `<lb/>` \(line break\)
+-   `<pb/>` \(page break\)
 
 #### Fold
 All files must have a `<fold>` root element, with an `@xml:id` attribute with the source images file name as id. There can not be any text contents directly in the `<fold>`
