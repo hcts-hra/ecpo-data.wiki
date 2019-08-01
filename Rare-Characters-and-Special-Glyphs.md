@@ -20,7 +20,7 @@ Here is a table for quick reference, or copy pasting.
 | U+FF1A |：| FULLWIDTH COLON |
 | U+FF1B |；| FULLWIDTH SEMICOLON |
 
-There's an usable website (of traditional chinese) for you to check the character and its unicode and also reversely. 
+There's an usable website (of traditional chinese) for you to check the character and its unicode and also reversely: 
 https://www.ifreesite.com/unicode-ascii-ansi.htm
 
 Lastly, we use a special entity reference for unreadable characters, these will not display a normal character with any fonts you have on your computers. Feel free to create an inline comment with further info as in the following example where two illegible characters occurred inside a paragraph. 
