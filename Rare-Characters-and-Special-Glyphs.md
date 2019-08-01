@@ -1,6 +1,9 @@
 ### Quickreference
 There are a number of special characters used in *Jingbao* which are not immediately available on your keyboards.
-The general principle is to use double width character whenever these are available, whitespace where it is used to order the text should be ideographic (double width) not singe. So `︖` not `?`!
+The general principle is to use double width character whenever these are available, whitespace where it is used to order the text should be ideographic (double width) not single:
+-    correct: `︖`
+-    false: `?`
+
 Here is a table for quick reference, or copy pasting. 
 
 | codepoint | character | name |
