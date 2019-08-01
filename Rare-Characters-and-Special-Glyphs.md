@@ -5,6 +5,7 @@ Here is a table for quick reference, or copy pasting.
 
 | codepoint | character | name |
 |--|--|--|
+| U+3000 |　| IDEOGRAPHIC SPACE |
 | U+3007 |〇| IDEOGRAPHIC NUMBER ZERO |
 | U+25c0 |◀| BLACK LEFT-POINTING TRIANGLE |
 | U+25b6 |▶| BLACK RIGHT-POINTING TRIANGLE |
