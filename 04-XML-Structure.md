@@ -22,6 +22,8 @@ We have four types of divisions which must be specified as `@type` attribute. Yo
 -   image
 -   advert
 -   other
+-   head (for running head on top of page)
+-   margin (for margin)
 
 #### Paragraphs and Lines
 Line-breaks need to be encoded, whenever they occur in the document. 
