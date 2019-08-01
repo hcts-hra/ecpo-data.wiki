@@ -16,5 +16,11 @@ Here is a table for quick reference, or copy pasting.
 | U+FF1A |：| FULLWIDTH COLON |
 | U+FF1B |；| FULLWIDTH SEMICOLON |
 
-Lastly, we use a special entity reference for unreadable characters:
+Lastly, we use a special entity reference for unreadable characters, these will not display a normal character with any fonts you have on your computers. Feel free to create an inline comment with further info as in the following example where two illegible characters occurred inside a paragraph. 
 
+```xml
+<p>
+<!-- This is illegible could be 漢字 -->
+漢字漢字&gaiji;&gaiji;漢字漢字<lb/>
+</p>
+```
