@@ -78,13 +78,13 @@ Compared to this:
 here advertisements 1 and 3 are in the default direction as in the first example, while number 2 is horizontal left-to-right. The upshot is that you should try to find the most top level `div` to encode mode and direction once, instead of specifying it on every single div as in the last example, which is equivalent to the one above:
 ```xml
 <div>
-  <div type='advert' type='other' mode="vertical-rl">
+  <div type='advert' mode="vertical-rl" dir='rtl'>
     <!-- first contents -->
   </div>
   <div type='advert' mode="horizontal-tb" dir='ltr'>
     <!-- second contents -->
   </div>
-  <div type='advert' type='other' mode="vertical-rl">
+  <div type='advert' mode="vertical-rl" dir='rtl'>
     <!-- third contents -->
   </div>
 </div>
