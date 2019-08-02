@@ -7,7 +7,7 @@ The schema is also used by travis to validate your files. If you wish to run the
 
 ### Basic Structure
 
-Our schema uses X elements:
+Our schema defines five elements:
 -   `<fold>`
 -   `<div>` \(division\)
 -   `<p>`  \(paragraph\) 
