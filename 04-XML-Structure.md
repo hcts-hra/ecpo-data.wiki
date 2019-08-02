@@ -16,10 +16,17 @@ Our schema uses X elements:
 
 #### Fold
 All files must have a `<fold>` root element, with an `@xml:id` attribute with the source images file name as id. There can not be any text contents directly in the `<fold>`. On each fold please encode recto-verso pairs in their correct sequence see the [wikipedia entry](https://en.wikipedia.org/wiki/Recto_and_verso) for a full explanation:
-![vertical-rl recto-verso](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Recto_and_verso_RTL.svg/1200px-Recto_and_verso_RTL.svg.png)
+![vertical-rl recto-verso](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Recto_and_verso_RTL.svg/1200px-Recto_and_verso_RTL.svg.png) eg.:
+
+```xml
+<div type='page' page='verso' n='4'>
+  <!-- contents here -->
+</div>
+```
 
 #### Division
-We have four types of divisions which must be specified as `@type` attribute. You can nest divisions freely. But one division per segment should be the norm. 
+We have seven types of divisions which must be specified as `@type` attribute. You can nest divisions freely. But one division per segment should be the norm. 
+-   page
 -   article
 -   image
 -   advert
@@ -28,8 +35,60 @@ We have four types of divisions which must be specified as `@type` attribute. Yo
 -   margin (for margin)
 
 #### Paragraphs and Lines
-Line-breaks need to be encoded, whenever they occur in the document. 
+Line-breaks need to be encoded, whenever they occur in the document. The last line of a page should have a page-break instead.
+
 We do not mark individual lines, sentences, etc, but paragraphs. A paragraph must appear inside a `<div>` and you should use your own judgment where these begin or end. We want to capture the semantics of the contents, not the visual appearance of the layout. 
+
+#### Writing Modes and Direction
+Our sources switch between writing modes and direction freely. XML on the other side only accepts latin style horizontal left-to-right input. This means that you should type the text as it flows in the natural language, but need to capture the [direction](https://developer.mozilla.org/en-US/docs/Web/CSS/direction) and [writing-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/writing-mode) in which it appears on the page using `@mode` and `@dir` attributes. These are modelled after CSS3, so you can consult the CSS documentation for how these work. A very good summary can be found on this page by the [W3C](https://www.w3.org/International/articles/vertical-text/).
+
+Our default mode is `vertical-rl`. Since this is declared as an attribute on a `div` element, all the children of a `div` inherit its parent's attributes. So the following example of a hypothetical centre piece with three advertisements:
+
+```xml
+<div type='other' mode="vertical-rl">
+  <div type='advert'>
+    <!-- first contents -->
+  </div>
+  <div type='advert'>
+    <!-- second contents -->
+  </div>
+  <div type='advert'>
+    <!-- third contents -->
+  </div>
+</div>
+```
+
+means that all three advertisements are written from right to left in vertical layout (the default).
+
+Compared to this:
+```xml
+<div type='other' mode="vertical-rl">
+  <div type='advert'>
+    <!-- first contents -->
+  </div>
+  <div type='advert' mode="horizontal-tb" dir='ltr'>
+    <!-- second contents -->
+  </div>
+  <div type='advert'>
+    <!-- third contents -->
+  </div>
+</div>
+```
+
+here advertisements 1 and 3 are in the default direction as in the first example, while number 2 is horizontal left-to-right. The upshot is that you should try to find the most top level `div` to encode mode and direction once, instead of specifying it on every single div as in the last example, which is equivalent to the one above:
+```xml
+<div>
+  <div type='advert' type='other' mode="vertical-rl">
+    <!-- first contents -->
+  </div>
+  <div type='advert' mode="horizontal-tb" dir='ltr'>
+    <!-- second contents -->
+  </div>
+  <div type='advert' type='other' mode="vertical-rl">
+    <!-- third contents -->
+  </div>
+</div>
+```
 
 ### Example
 
