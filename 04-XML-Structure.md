@@ -103,15 +103,15 @@ The following example encodes the header of [this issue](https://kjc-sv034.kjc.u
 <fold xml:id="jb_3798_1939-04-24_0001+0004">
     <!-- … start recto page   -->
     <div type="page" page="recto" n="1">
-        <div type="head">
-            <div dir="rtl" mode="horizontal-tb">
+        <div type="head" dir="rtl" mode="horizontal-tb">
+            <div>
                 晶報<lb/>
             </div>
             <div dir="ltr" mode="horizontal-tb">
                 The Crystal<lb/>
                 發行人 A. L. Teodoro<lb/>
             </div>
-            <div dir="rtl" mode="horizontal-tb">
+            <div>
                 館址漢口路二九九號　電話九三四二八<lb/>
                 中華郵政特准掛號立券按照總包優益寄送之報紙<lb/>
                 ◀公共租界工部局登記證Ｃ字廿四號▶<lb/> 
