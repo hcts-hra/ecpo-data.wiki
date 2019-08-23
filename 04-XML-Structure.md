@@ -145,4 +145,4 @@ The following example encodes the header of [this issue](https://kjc-sv034.kjc.u
 </fold>
 
 ```
-* Don't forget the line break at the end of each line, including empty ones in the image division.
+* Don't forget the line break at the end of each line.
