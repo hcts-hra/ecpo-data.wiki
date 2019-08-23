@@ -127,5 +127,22 @@ The following example encodes the header of [this issue](https://kjc-sv034.kjc.u
 ```
 ### Remindings
 
-* The advertisements in the middle or any parts that do not belong to any page (neither verso nor recto) still need to be independently "div"-ed apart. Or the grammatical error would come out.
+* The advertisements in the middle or any parts that do not belong to any page (neither verso nor recto) still need to be independently "div"-ed apart. Or the grammatical error would come out. 
+```xml
+..................
+<fold xml:id="jb_3798_1939-04-24_0001+0004">
+    <!-- … start recto page   -->
+    <div type="page" page="recto" n="1">
+    .................
+    </div> 
+    <div type="page" page="verso" n="4">
+    .................
+    </div>
+    <!-- besides the two pages above there would be still some parts below to div  -->
+    <div>
+    .................
+    </div>      
+</fold>
+
+```
 * Don't forget the line break at the end of each line, including empty ones in the image division.
