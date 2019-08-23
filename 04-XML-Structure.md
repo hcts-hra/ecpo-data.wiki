@@ -125,3 +125,7 @@ The following example encodes the header of [this issue](https://kjc-sv034.kjc.u
 </fold>
 
 ```
+### Remindings
+
+* The advertisements in the middle or any parts that do not belong to any page (neither verso nor recto) still need to be independently "div"-ed apart. Or the grammatical error would come out.
+* Don't forget the line break at the end of each line, including empty ones in the image division.
