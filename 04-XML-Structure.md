@@ -15,7 +15,8 @@ Our schema defines five elements:
 -   `<pb/>` \(page break\)
 
 #### Fold
-All files must have a `<fold>` root element, with three attributes: an `@xml:id` attribute with the source images file name as id. The two other attributes are optional and will only be entered when the file contents was proof-read. Editors then enter the date the proof-read was finished in `@lastedit` following the schema ```YYYY-MM-DD``` and the GitHub user-name of the editor in `@lasteditor`.
+All files must have a `<fold>` root element and a mandatory `@xml:id` attribute with the source images file name as id. 
+Two other attributes are optional, they will be entered when the file contents (i.e. the full text) was proof-read. Editors then enter the date the proof-read was finished in `@lastedit` following the schema ```YYYY-MM-DD``` and the GitHub user-name of the editor in `@lasteditor`.
 
 There can not be any text contents directly in the `<fold>`. On each fold please encode recto-verso pairs in their correct sequence see the [wikipedia entry](https://en.wikipedia.org/wiki/Recto_and_verso) for a full explanation:
 ![vertical-rl recto-verso](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Recto_and_verso_RTL.svg/1200px-Recto_and_verso_RTL.svg.png) eg.:
