@@ -1,0 +1,11 @@
+Some characters can show differently according to the font used. Some fonts use the code point of the normalized version, some not.
+
+example: U+76F4 直, which can also be displayed like ⿺𠃊𥃭, e.g. when using the I.Ming font.
+
+If these characters appear in the text, always indicate, which version is in the paper. to do so, use “Ideographic Description Characters” (IDS) characters in a comment.
+
+example: 
+直 <!-- character shows font-dependent variations, char found here: ⿺𠃊𥃭 -->
+植 <!-- character shows font-dependent variations, char found here: ⿰木⿺𠃊𥃭 -->
+
+If the same character appears multiple times in the same fold, you can use an abbreviated form after the second occurrence: <!-- ⿰木⿺𠃊𥃭 -->
