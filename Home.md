@@ -1,4 +1,4 @@
-Welcome to the ECPO wiki!
+Welcome to the ECPO wiki!!
 
 In this wiki you can find a general introduction to our workflow, and links to help you get set up and running with all things related to *ECPO*.
 
