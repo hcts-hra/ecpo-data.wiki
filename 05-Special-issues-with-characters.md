@@ -23,7 +23,7 @@ If the same character appears multiple times in the same fold, you can use an ab
 If individual characters were rotated in the print, enter the character in its regular form and add a comment (rotation degrees always assume clockwise rotation).
 
 Example:  
-
+![](https://raw.githubusercontent.com/exc-asia-and-europe/ecpo-full-text/main/wiki_images/morphology_after_opening.png)
 ![](https://raw.githubusercontent.com/exc-asia-and-europe/ecpo/main/wiki-images/rotated_char_in_text-jb_3795_1939-04-21_0001to0004_p4.png)
 
 `華 <!-- character 華 rotated by 90 degrees -->` 
