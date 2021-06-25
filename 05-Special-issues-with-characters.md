@@ -5,6 +5,7 @@ Some characters can show differently according to the font used. Some fonts use 
 Example: 
 Character U+76F4 直, which can also be displayed like `⿺𠃊𥃭`, e.g. when using the I.Ming font.
 
+
 If these characters appear in the text, always indicate, which version is in the paper. To do so, use “Ideographic Description Characters” (IDS) to describe the characters within a comment.
 
 Example: 
@@ -25,3 +26,4 @@ Example:
 
 `華 <!-- character 華 rotated by 90 degrees -->`
 rotation degrees always assume clockwise rotation. 
+
