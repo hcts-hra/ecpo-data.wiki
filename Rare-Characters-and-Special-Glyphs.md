@@ -19,8 +19,13 @@ Here is a table for quick reference, or copy pasting.
 | U+FF01 |！| FULLWIDTH EXCLAMATION MARK |
 | U+FF1A |：| FULLWIDTH COLON |
 | U+FF1B |；| FULLWIDTH SEMICOLON |
+| U+25C7 |◇| WHITE DIAMOND |
+| U+300E |『| LEFT WHITE CORNER BRACKET |
+| U+300F |』| RIGHT WHITE CORNER BRACKET |
+| U+300C |「| LEFT CORNER BRACKET |
+| U+300D |」| RIGHT CORNER BRACKET |
 
-There's an usable website (of traditional chinese) for you to check the character and its unicode and also reversely: 
+There's an usable website (of traditional Chinese) for you to check the character and its Unicode and also reversely: 
 [unicode-ascii-ansi](https://www.ifreesite.com/unicode-ascii-ansi.htm)
 
 Lastly, we use a special entity reference for unreadable characters, these will not display a normal character with any fonts you have on your computers. Feel free to create an inline comment with further info as in the following example where two illegible characters occurred inside a paragraph. 
