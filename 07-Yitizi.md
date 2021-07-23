@@ -1,4 +1,4 @@
-### 異體字 Yi ti zi 
+### 異體字 Yi ti zi (variant characters)
 
 
 At the moment, we record characters as they occur in the source with their respective unicode codepoint. In a number of cases, these characters are less commonly used today. We therefore decided to document all the variants we use. Mapping the modern characters to their Republican china counterpart will also be essential for the functionality of the full text search. 
