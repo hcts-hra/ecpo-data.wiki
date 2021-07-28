@@ -150,3 +150,48 @@ The following example encodes the header of [this issue](https://kjc-sv034.kjc.u
 
 ```
 * Don't forget the line break at the end of each line.
+
+### Page structure
+
+The project has made some decisions about the recording sequence of pages. basically, we follow the normal reading sequence, so on a "page 1 and 4" fold, page 1 comes first, and on a "page 3 and 2" fold, page 2 comes first. In addition, we decided to record the contents of the "central fold" always after the contents of the page at the right. 
+
+Examples:
+"page 1 and 4" fold and "page 5 and 8" fold:
+
+``` 
+Pages 1 and 5:
+[masthead] or [header top]
+[advertisement right, advertisement left]
+page contents
+outer margin
+<pb/>
+```
+
+``` 
+Pages 4 and 8: 
+[header top]
+page contents
+outer margin
+<pb/>
+central fold
+```
+
+"page 3 and 2" fold and "page 7 and 6" fold:
+
+``` 
+Pages 2 and 6:
+[header top]
+page contents
+outer margin
+<pb/>
+central fold
+```
+
+``` 
+Pages 3 and 7: 
+[header top]
+page contents
+outer margin
+<pb/>
+```
+
