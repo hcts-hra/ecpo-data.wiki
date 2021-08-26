@@ -34,7 +34,10 @@ If text is written in Latin characters, just enter the Latin script letters as t
 If the Latin characters are rotated, enclose the character with the `<r>` element and use the attribute `style="transform: rotate(90deg);"`.
 
 Example from jb_3797_1939-04-23_0006to0007, page 7, center:  
-`舞步者，<r style="transform: rotate(90deg);">Lamb<lb/>
-ath Walk</r>爲一男<lb/>` 
+
+```
+舞步者，<r style="transform: rotate(90deg);">Lamb<lb/>
+ath Walk</r>爲一男<lb/>
+```
 
 See also [Issue #71 "Western characters within Chinese text"](https://github.com/exc-asia-and-europe/ecpo/issues/71).
