@@ -41,3 +41,16 @@ ath Walk</r>爲一男<lb/>
 ```
 
 See also [Issue #71 "Western characters within Chinese text"](https://github.com/exc-asia-and-europe/ecpo/issues/71).
+
+
+### Links
+
+To check for additional information about individual characters, you may find these links interesting:
+
+[漢典 / 汉典](https://www.zdic.net/) "Han dian" (mainland China) provides a lot of information on individual characters
+
+[全字庫](https://www.cns11643.gov.tw) "Quan zi ku" (Taiwan) provides a lot of information on individual characters
+
+[GlyphWiki](https://glyphwiki.org/) Great to check for glyphs of a character/code point
+
+[Ishida's Unicode Converter](https://r12a.github.io/app-conversion/) gives you a large number of different encodings of whatever you enter
