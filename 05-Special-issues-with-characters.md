@@ -1,30 +1,40 @@
-### Font-dependent display variants
+### Glyphs: Font-dependent display variants
 
-Some characters can show differently according to the font used. Some fonts use the code point of the normalized version, some not.
+Some characters with a specific Unicode code point may be rendered differently. These are called glyphs. You will notice that when you set your web browser to use a different font, for example Arial Unicode MS, or Hanazono, or PMingLiU, even though the code point of the character does not change, these fonts may render the character differently, i.e. show a different glyph. 
 
-Example: 
-Character U+76F4 直, which can also be displayed like `⿺𠃊𥃭`, e.g. when using the I.Ming font.
+For some other characters, variants were encoded in Unicode. This means, different variants of the same character can be represented with different Unicode code points. We compiled an (incomplete) list of these characters on the [異體字 Yi ti zi (variant characters)](https://github.com/exc-asia-and-europe/ecpo/wiki/07-Yitizi#%E7%95%B0%E9%AB%94%E5%AD%97-yi-ti-zi-variant-characters) page.
 
+Within the project, we do not specify, which glyph is used for a certain character. We "just" encode the character with correct Unicode code point. 
 
-If these characters appear in the text, always indicate, which version is in the paper. To do so, use “Ideographic Description Characters” (IDS) to describe the characters within a comment.
+Examples: 
 
-Example: 
-
-`直 <!-- character shows font-dependent variations, char found here: ⿺𠃊𥃭 -->`
-
-`植 <!-- character shows font-dependent variations, char found here: ⿰木⿺𠃊𥃭 -->`
-
-If the same character appears multiple times in the same fold, you can use an abbreviated form after the second occurrence: `<!-- ⿰木⿺𠃊𥃭 -->`
+| code point | character | references |
+| -- | -- | -- |
+| U+76F4 | 直 | [character on handian](https://www.zdic.net/hant/%E7%9B%B4), [character on glyphwiki](https://glyphwiki.org/wiki/u76f4) |
+| U+U690 | 植 | [character on glyphwiki](https://glyphwiki.org/wiki/u690d) |
+| U+6B96 | 殖 | [character on glyphwiki](https://glyphwiki.org/wiki/u6b96) |
+| U+7F6E | 置 | [character on glyphwiki](https://glyphwiki.org/wiki/u7f6e) |
+| U+93F9 | 鏹 | [character on glyphwiki](https://glyphwiki.org/wiki/u93f9) |
+| U+6EC7 | 滇 | [character on glyphwiki](https://glyphwiki.org/wiki/u6ec7) |
+| U+6168 | 慨 | [character on glyphwiki](https://glyphwiki.org/wiki/u6168) |
 
 ### Other
 
-#### Rotated characters
+#### Rotated Chinese characters
 
-If individual characters were rotated in the print, enter the character in its regular form and add a comment (rotation degrees always assume clockwise rotation).
+If individual Chinese characters were rotated in the print, this needs to be recorded. To do so, enclose the character with the `<r>` element and use the attribute `style="transform: rotate(90deg);"`.
 
-Example:  
+Example from jb_3797_1939-04-23_0001to0004, page 4, top column, middle:  
+`<r style="transform: rotate(90deg);">表</r>` 
 
-![](https://raw.githubusercontent.com/exc-asia-and-europe/ecpo/main/wiki_images/rotated_char.png)
+#### Latin characters
 
-`華 <!-- character 華 rotated by 90 degrees -->` 
+If text is written in Latin characters, just enter the Latin script letters as they occur in the original.
 
+If the Latin characters are rotated, enclose the character with the `<r>` element and use the attribute `style="transform: rotate(90deg);"`.
+
+Example from jb_3797_1939-04-23_0006to0007, page 7, center:  
+`舞步者，<r style="transform: rotate(90deg);">Lamb<lb/>
+ath Walk</r>爲一男<lb/>` 
+
+See also [Issue #71 "Western characters within Chinese text"](https://github.com/exc-asia-and-europe/ecpo/issues/71).
