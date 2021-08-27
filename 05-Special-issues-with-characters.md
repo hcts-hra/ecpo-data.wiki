@@ -54,3 +54,5 @@ To check for additional information about individual characters, you may find th
 [GlyphWiki](https://glyphwiki.org/) Great to check for glyphs of a character/code point
 
 [Ishida's Unicode Converter](https://r12a.github.io/app-conversion/) gives you a large number of different encodings of whatever you enter
+
+[codepoint search](https://www.fileformat.info/info/unicode/char/search.htm) enter character to find its code point
