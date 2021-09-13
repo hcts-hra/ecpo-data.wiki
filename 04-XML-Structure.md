@@ -150,3 +150,133 @@ The following example encodes the header of [this issue](https://kjc-sv034.kjc.u
 
 ```
 * Don't forget the line break at the end of each line.
+
+### Page structure
+
+The project has made some decisions about the recording sequence of pages. basically, we follow the normal reading sequence, so on a "page 1 and 4" fold, page 1 comes first, and on a "page 2 and 3" fold, page 2 comes first. In addition, we decided to record the contents of the "middle of the fold" always after the contents of the verso page. 
+
+Examples:
+"page 1 and 4" fold and "page 5 and 8" fold:
+
+``` 
+Pages 1 and 5:
+[masthead] or [header top]
+[advertisement right, advertisement left]
+page contents
+outer margin
+<pb/>
+```
+
+```
+<fold xml:id="jb_3798_1939-04-24_0001+0004">
+    <!-- … start recto page   -->
+    <div type="page" page="recto" n="1">
+        <div type="head" dir="rtl" mode="horizontal-tb">
+        	<!--  …  -->
+        </div>
+        <div type="advert"><!--  …  --></div>
+        <div type="article"><!--  …  --></div>
+        <div type="margin">
+        	<!--  …  --><pb/>
+        </div>
+    </div>  
+    <!-- start verso page   -->
+    <!--  …  -->
+</fold>
+```
+
+``` 
+Pages 4 and 8: 
+[header top]
+page contents
+outer margin
+<pb/>
+central fold
+```
+
+```
+<fold xml:id="jb_3798_1939-04-24_0001+0004">
+    <!-- … start recto page   -->
+	    <!--  …  -->
+    <!-- start verso page   -->
+    <div type="page" page="verso" n="4">
+        <div type="margin" dir="rtl" mode="horizontal-tb">
+        	<!--  …  -->
+        </div>
+        <div type="article"><!--  …  --></div>
+        <div type="advert"><!--  …  --></div>
+        <div type="margin">
+        	<!--  …  --><pb/>
+        </div>
+    </div>  
+	<!-- start middle of the fold -->
+    <div type="margin" dir="rtl" mode="vertical-rl">
+        <div type="advert">
+			<!--  …  -->
+		</div>
+    </div>  
+</fold>
+```
+
+
+"page 2 and 3" fold and "page 6 and 7" fold:
+
+``` 
+Pages 2 and 6:
+[header top]
+page contents
+outer margin
+<pb/>
+central fold
+```
+
+```
+<fold xml:id="jb_3795_1939-04-21_0002+0003">
+    <!-- start verso page   -->
+    <div type="page" page="verso" n="2">
+        <div type="margin" dir="rtl" mode="horizontal-tb">
+        	<!--  …  -->
+        </div>
+        <div type="article"><!--  …  --></div>
+        <div type="advert"><!--  …  --></div>
+        <div type="margin">
+        	<!--  …  --><pb/>
+        </div>
+    </div>  
+	<!-- start middle of the fold -->
+    <div type="margin" dir="rtl" mode="vertical-rl">
+        <div type="advert">
+			<!--  …  -->
+		</div>
+    </div>  
+    <!-- … start recto page   -->
+	    <!--  …  -->
+</fold>
+```
+
+
+``` 
+Pages 3 and 7: 
+[header top]
+page contents
+outer margin
+<pb/>
+```
+
+```
+<fold xml:id="jb_3795_1939-04-21_0002+0003">
+    <!-- start verso page   -->
+    	<!--  …  -->
+    <!-- … start recto page   -->
+    <div type="page" page="recto" n="3">
+        <div type="head" dir="rtl" mode="horizontal-tb">
+        	<!--  …  -->
+        </div>
+        <div type="advert"><!--  …  --></div>
+        <div type="article"><!--  …  --></div>
+        <div type="margin">
+        	<!--  …  --><pb/>
+        </div>
+    </div>  
+</fold>
+```

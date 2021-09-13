@@ -25,8 +25,9 @@ Here is a table for quick reference, or copy pasting.
 | U+300C |「| LEFT CORNER BRACKET |
 | U+300D |」| RIGHT CORNER BRACKET |
 
-There's an usable website (of traditional Chinese) for you to check the character and its Unicode and also reversely: 
-[unicode-ascii-ansi](https://www.ifreesite.com/unicode-ascii-ansi.htm)
+There's an usable website (of traditional Chinese) for you to check the character and its Unicode code point and also reversely: 
+[unicode-ascii-ansi](https://www.ifreesite.com/unicode-ascii-ansi.htm), alternatively (with many more output forms) see Mr. Ishida's [Unicode code converter](https://r12a.github.io/app-conversion/)
+
 
 Lastly, we use a special entity reference for unreadable characters, these will not display a normal character with any fonts you have on your computers. Feel free to create an inline comment with further info as in the following example where two illegible characters occurred inside a paragraph. 
 
