@@ -12,6 +12,8 @@ Here is a table for quick reference, or copy pasting.
 | U+3007 |〇| IDEOGRAPHIC NUMBER ZERO |
 | U+25c0 |◀| BLACK LEFT-POINTING TRIANGLE |
 | U+25b6 |▶| BLACK RIGHT-POINTING TRIANGLE |
+| U+25B2 |▲| BLACK UP-POINTING TRIANGLE    |
+| U+25BC |▼| BLACK DOWN-POINTING TRIANGLE |
 | U+FF0C |，| FULLWIDTH COMMA |
 | U+3001 |、| IDEOGRAPHIC COMMA |
 | U+3002 |。| IDEOGRAPHIC FULL STOP |
@@ -19,11 +21,12 @@ Here is a table for quick reference, or copy pasting.
 | U+FF01 |！| FULLWIDTH EXCLAMATION MARK |
 | U+FF1A |：| FULLWIDTH COLON |
 | U+FF1B |；| FULLWIDTH SEMICOLON |
-| U+25C7 |◇| WHITE DIAMOND |
 | U+300E |『| LEFT WHITE CORNER BRACKET |
 | U+300F |』| RIGHT WHITE CORNER BRACKET |
 | U+300C |「| LEFT CORNER BRACKET |
 | U+300D |」| RIGHT CORNER BRACKET |
+| U+25C7 |◇| WHITE DIAMOND |
+| U+2605 |★| BLACK STAR |
 
 There's an usable website (of traditional Chinese) for you to check the character and its Unicode code point and also reversely: 
 [unicode-ascii-ansi](https://www.ifreesite.com/unicode-ascii-ansi.htm), alternatively (with many more output forms) see Mr. Ishida's [Unicode code converter](https://r12a.github.io/app-conversion/)
