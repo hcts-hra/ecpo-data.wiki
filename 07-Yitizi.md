@@ -27,14 +27,12 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |值| U+503C |値| U+5024 |
 |真| U+771F |眞| U+771E |
 |填| U+586B |塡| U+5861 |
+|鎮| U+93AE |鎭| U+93AD |
 |決| U+6C7A |决| U+51B3 |
 |涼| U+6DBC |凉| U+51C9 |
 |幫| U+5E6B |帮| U+5E2E |
 |衛| U+885B |衞| U+885E |
-|即| U+5373 |卽| U+537D |
-|回| U+56DE |囘| U+56D8 |
 |告| U+544A |吿| U+543F |
-|鎮| U+93AE |鎭| U+93AD |
 |舉| U+8209 |擧| U+64E7 |
 |群| U+7FA4 |羣| U+7FA3 |
 |樓| U+6A13 |楼| U+697C |
