@@ -27,6 +27,7 @@ Here is a table for quick reference, or copy pasting.
 | U+300D |」| RIGHT CORNER BRACKET |
 | U+25C7 |◇| WHITE DIAMOND |
 | U+2605 |★| BLACK STAR |
+| U+2605 |◘| INVERSE BULLET |
 
 There's an usable website (of traditional Chinese) for you to check the character and its Unicode code point and also reversely: 
 [unicode-ascii-ansi](https://www.ifreesite.com/unicode-ascii-ansi.htm), alternatively (with many more output forms) see Mr. Ishida's [Unicode code converter](https://r12a.github.io/app-conversion/)
