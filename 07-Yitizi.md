@@ -19,7 +19,6 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |腳| U+8173 |脚| U+811A |
 |眾| U+773E |衆| U+8846 |
 |回| U+56DE |囘| U+56D8 |
-|款| U+6B3E |欵| U+6B35 |
 |即| U+5373 |卽| U+537D |
 |概| U+6982 |槪| U+69EA |
 |鄉| U+9109 |鄕| U+9115 |
@@ -27,6 +26,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |啟| U+555F |啓| U+5553 |
 |教| U+6559 |敎| U+654E |
 |夠| U+5920 |够| U+591F |
+|夠| U+5920 |彀| U+5F40 |
 |值| U+503C |値| U+5024 |
 |真| U+771F |眞| U+771E |
 |填| U+586B |塡| U+5861 |
@@ -42,28 +42,41 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |衛| U+885B |衞| U+885E |
 |告| U+544A |吿| U+543F |
 |舉| U+8209 |擧| U+64E7 |
+|舉| U+8209 |𦦙| U+26999 |
 |群| U+7FA4 |羣| U+7FA3 |
 |樓| U+6A13 |楼| U+697C |
 |劫| U+52AB |刼| U+523C |
+|坳| U+5773 |㘭| U+362D |
 |效| U+6548 |効| U+52B9 |
+|卹| U+5379 |䘏| U+460F |
+|款| U+6B3E |欵| U+6B35 |
+|嗽| U+55FD |𠻳| U+20EF3 |
+|樕| U+6A15 |𣙙| U+23659 |
+|隙| U+9699 |𨻶| U+28EF6 |
 |鋪| U+92EA |舖| U+8216 |
 |秘| U+79D8 |祕| U+7955 |
-|只| U+53EA |祗| U+7957 |
+|耽| U+803D |躭| U+8EAD |
+|熠| U+71A0 |𦒉| U+26489 |
+|捏| U+634F |揑| U+63D1 |
 |青| U+9752 |靑| U+9751 |
 |清| U+6E05 |淸| U+6DF8 |
 |蠔| U+8814 |𧐢| U+27422 |
 |廈| U+5EC8 |厦| U+53A6 |
-|熠| U+71A0 |𦒉| U+26489 |
+|纏| U+7E8F |纒| U+7E92 |
+|冤| U+51A4 |寃| U+5BC3 |
+|只| U+53EA |祗| U+7957 |
 |並| U+4E26 |并| U+5E76 |
 |并| U+5E76 |幷| U+5E77 |
 |屏| U+5C4F |屛| U+5C5B |
 |併| U+4F75 |倂| U+5002 |
-|坳| U+5773 |㘭| U+362D |
-|耽| U+803D |躭| U+8EAD |
-|冤| U+51A4 |寃| U+5BC3 |
-|捏| U+634F |揑| U+63D1 |
 |污| U+6C61 |汚| U+6C5A |
 |污| U+6C61 |汙| U+6C59 |
+|爽| U+723D |𠁊| U+2004A |
+|藥| U+85E5 |薬| U+85AC |
+|脖| U+8116 |𩓐| U+294D0 |
+|孽| U+5B7D |孼| U+5B7C |
+
+
 
 
 If you find more typical variants, please let us know, so we can expand this list.
