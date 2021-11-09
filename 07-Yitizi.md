@@ -21,15 +21,23 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |回| U+56DE |囘| U+56D8 |
 |款| U+6B3E |欵| U+6B35 |
 |即| U+5373 |卽| U+537D |
+|概| U+6982 |槪| U+69EA |
+|鄉| U+9109 |鄕| U+9115 |
+|暨| U+66A8 |曁| U+66C1 |
 |啟| U+555F |啓| U+5553 |
 |教| U+6559 |敎| U+654E |
 |夠| U+5920 |够| U+591F |
 |值| U+503C |値| U+5024 |
 |真| U+771F |眞| U+771E |
 |填| U+586B |塡| U+5861 |
+|慎| U+614E |愼| U+613C |
 |鎮| U+93AE |鎭| U+93AD |
+|顛| U+985B |顚| U+985A |
 |決| U+6C7A |决| U+51B3 |
 |涼| U+6DBC |凉| U+51C9 |
+|況| U+6CC1 |况| U+51B5 |
+|湊| U+6C4A |凑| U+51D1 |
+|淒| U+6DD2 |凄| U+51C4 |
 |幫| U+5E6B |帮| U+5E2E |
 |衛| U+885B |衞| U+885E |
 |告| U+544A |吿| U+543F |
@@ -54,8 +62,8 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |耽| U+803D |躭| U+8EAD |
 |冤| U+51A4 |寃| U+5BC3 |
 |捏| U+634F |揑| U+63D1 |
-|(污| U+6C61 |汚| U+6C5A) |
-|(汙| U+6C59 |汚| U+6C5A) |
+|污| U+6C61 |汚| U+6C5A |
+|污| U+6C61 |汙| U+6C59 |
 
 
 If you find more typical variants, please let us know, so we can expand this list.
