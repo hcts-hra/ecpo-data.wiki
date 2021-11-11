@@ -75,6 +75,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |藥| U+85E5 |薬| U+85AC |
 |脖| U+8116 |𩓐| U+294D0 |
 |孽| U+5B7D |孼| U+5B7C |
+|内| U+5185 |內| U+5167 |
 
 
 
