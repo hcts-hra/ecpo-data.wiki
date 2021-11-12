@@ -129,7 +129,7 @@ Different characters
 |只| U+53EA |祗| U+7957 |
 |夠| U+5920 |彀| U+5F40 |
 
-Characters having "己", "已", or "巳" (Please always type what shown in the newspaper, even if it is a clear mistake in the sentence.)
+Characters having "己", "已", or "巳" (Please always type what is shown in the newspaper, even if it is a clear mistake in the sentence.)
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |杞| U+675E |𣏌| U+233CC |
