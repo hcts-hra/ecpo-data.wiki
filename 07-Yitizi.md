@@ -1,63 +1,137 @@
 ### 異體字 Yi ti zi (variant characters)
 
-
+#### Introduction
 At the moment, we record characters as they occur in the source with their respective unicode codepoint. In a number of cases, these characters are less commonly used today. We therefore decided to document all the variants we use. Mapping the modern characters to their Republican china counterpart will also be essential for the functionality of the full text search. 
 
+####  Regulations of Typing 
+##### Variants of glyphs  and code points
 The Unicode standard is not fully consistent in its encoding of characters. For example, in our sources, the character 靑 (U+9751) is used instead of 青 (U+9752), or  淸 (U+6DF8) instead of 清 (U+6E05). However, other characters with 靑/青 as component, like 請 (U+8ACB), 情 (U+60C5), or 靜 (U+975C) are only encoded with one code point. In these cases, different fonts may render the characters with other glyphs. In other cases, the variants were encoded with individual code points, like 値 (U+5024) -which is used in our material- and 值 (U+503C), whereas for 直 (U+76F4) this is not the case. 
 
+##### Avoid using "CJK Compatibility Ideographs block"
 To limit the confusion, we decided to always use the most accurate code point, except for the special Unicode "CJK Compatibility Ideographs block" (U+F900...U+FAFF). So we will use 令 (U+4EE4) instead of 令 (U+F9A8), because it is part of the Compatibility Ideographs block, even though the latter might visually appear more accurate.  
 
+#### More References
 For some more background about character encoding in Unicode, see for example Ken Lunde's "[CJKV Information Processing: Chinese, Japanese, Korean & Vietnamese Computing](https://learning.oreilly.com/library/view/cjkv-information-processing/9780596156114/),"  O'Reilly: 2008 (2nd ed.).  There is also a section in the Unicode FAQ about this subject: [Unicode FAQ #3: If the character shapes are different in different parts of East Asia, why were the characters unified?](https://www.unicode.org/faq/han_cjk.html#3). If you're looking for  fonts covering many of the different Asian characters including regional glyph variants, a good starting point is the [List of CJK fonts](https://en.wikipedia.org/wiki/List_of_CJK_fonts) on Wikipedia.
+
+#### Table of Variations
 
 A number of 異體字 *yitizi* appear regularly throughout the newspapers. In most cases, the modern character is incorrect. Therefore, please ALWAYS CHECK, if a Unicode code point  exists for the variant for m that was common in Republican China. Some examples:
 
+Radical "冫" 
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|決| U+6C7A |决| U+51B3 |
+|涼| U+6DBC |凉| U+51C9 |
+|況| U+6CC1 |况| U+51B5 |
+|湊| U+6C4A |凑| U+51D1 |
+|淒| U+6DD2 |凄| U+51C4 |
+
+Radical "爲"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |為| U+70BA |爲| U+7232 |
 |偽| U+507D |僞| U+50DE |
-|卻| U+537B |却| U+5374 |
-|腳| U+8173 |脚| U+811A |
-|眾| U+773E |衆| U+8846 |
-|回| U+56DE |囘| U+56D8 |
-|款| U+6B3E |欵| U+6B35 |
+
+Radical “皀”
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
 |即| U+5373 |卽| U+537D |
-|啟| U+555F |啓| U+5553 |
-|教| U+6559 |敎| U+654E |
-|夠| U+5920 |够| U+591F |
-|值| U+503C |値| U+5024 |
+|概| U+6982 |槪| U+69EA |
+|鄉| U+9109 |鄕| U+9115 |
+|暨| U+66A8 |曁| U+66C1 |
+
+Radical "眞" and "真" (Note: "直" itself has no variants)
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
 |真| U+771F |眞| U+771E |
 |填| U+586B |塡| U+5861 |
-|決| U+6C7A |决| U+51B3 |
-|涼| U+6DBC |凉| U+51C9 |
-|幫| U+5E6B |帮| U+5E2E |
-|衛| U+885B |衞| U+885E |
-|即| U+5373 |卽| U+537D |
-|回| U+56DE |囘| U+56D8 |
-|告| U+544A |吿| U+543F |
+|慎| U+614E |愼| U+613C |
 |鎮| U+93AE |鎭| U+93AD |
-|舉| U+8209 |擧| U+64E7 |
-|群| U+7FA4 |羣| U+7FA3 |
-|樓| U+6A13 |楼| U+697C |
-|劫| U+52AB |刼| U+523C |
-|效| U+6548 |効| U+52B9 |
-|鋪| U+92EA |舖| U+8216 |
-|秘| U+79D8 |祕| U+7955 |
-|只| U+53EA |祗| U+7957 |
+|顛| U+985B |顚| U+985A |
+|直| U+76F4 |||
+|值| U+503C |値| U+5024 |
+
+Radical "靑" 
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
 |青| U+9752 |靑| U+9751 |
 |清| U+6E05 |淸| U+6DF8 |
-|蠔| U+8814 |𧐢| U+27422 |
-|廈| U+5EC8 |厦| U+53A6 |
-|熠| U+71A0 |𦒉| U+26489 |
+
+Radical "幷" 
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
 |並| U+4E26 |并| U+5E76 |
 |并| U+5E76 |幷| U+5E77 |
 |屏| U+5C4F |屛| U+5C5B |
 |併| U+4F75 |倂| U+5002 |
-|坳| U+5773 |㘭| U+362D |
-|耽| U+803D |躭| U+8EAD |
-|冤| U+51A4 |寃| U+5BC3 |
-|捏| U+634F |揑| U+63D1 |
-|(污| U+6C61 |汚| U+6C5A) |
-|(汙| U+6C59 |汚| U+6C5A) |
 
+Different arrangements of radicals 
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|夠| U+5920 |够| U+591F |
+|群| U+7FA4 |羣| U+7FA3 |
+|啟| U+555F |啓| U+5553 |
+
+Change of radicals
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|劫| U+52AB |刼| U+523C |
+|坳| U+5773 |㘭| U+362D |
+|效| U+6548 |効| U+52B9 |
+|卻| U+537B |却| U+5374 |
+|腳| U+8173 |脚| U+811A |
+|卹| U+5379 |䘏| U+460F |
+|鋪| U+92EA |舖| U+8216 |
+|秘| U+79D8 |祕| U+7955 |
+|耽| U+803D |躭| U+8EAD |
+|熠| U+71A0 |𦒉| U+26489 |
+|蠔| U+8814 |𧐢| U+27422 |
+|脖| U+8116 |𩓐| U+294D0 |
+
+Subtle difference of writing
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|告| U+544A |吿| U+543F |
+|眾| U+773E |衆| U+8846 |
+|回| U+56DE |囘| U+56D8 |
+|教| U+6559 |敎| U+654E |
+|衛| U+885B |衞| U+885E |
+|内| U+5185 |內| U+5167 |
+|舉| U+8209 |擧| U+64E7 |
+|舉| U+8209 |𦦙| U+26999 |
+|樓| U+6A13 |楼| U+697C |
+|幫| U+5E6B |帮| U+5E2E |
+|款| U+6B3E |欵| U+6B35 |
+|嗽| U+55FD |𠻳| U+20EF3 |
+|樕| U+6A15 |𣙙| U+23659 |
+|隙| U+9699 |𨻶| U+28EF6 |
+|捏| U+634F |揑| U+63D1 |
+|爽| U+723D |𠁊| U+2004A |
+|藥| U+85E5 |薬| U+85AC |
+|孽| U+5B7D |孼| U+5B7C |
+
+Difference of "丶"
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|廈| U+5EC8 |厦| U+53A6 |
+|纏| U+7E8F |纒| U+7E92 |
+|冤| U+51A4 |寃| U+5BC3 |
+
+Difference of "亐"
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|污| U+6C61 |汚| U+6C5A |
+|污| U+6C61 |汙| U+6C59 |
+
+Different characters
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|只| U+53EA |祗| U+7957 |
+|夠| U+5920 |彀| U+5F40 |
+
+Characters having "己", "已", or "巳" (Please always type what is shown in the newspaper, even if it is a clear mistake in the sentence.)
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|杞| U+675E |𣏌| U+233CC |
 
 If you find more typical variants, please let us know, so we can expand this list.

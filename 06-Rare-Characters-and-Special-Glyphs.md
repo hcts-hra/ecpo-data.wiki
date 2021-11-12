@@ -21,12 +21,17 @@ Here is a table for quick reference, or copy pasting.
 | U+FF01 |！| FULLWIDTH EXCLAMATION MARK |
 | U+FF1A |：| FULLWIDTH COLON |
 | U+FF1B |；| FULLWIDTH SEMICOLON |
+| U+2015 |―| HORIZONTAL BAR |
+| U+2025 |‥| TWO DOT LEADER |
+| U+2026 |…| HORIZONTAL ELLIPSIS |
+| U+2027 |‧| HYPHENATION POINT |
 | U+300E |『| LEFT WHITE CORNER BRACKET |
 | U+300F |』| RIGHT WHITE CORNER BRACKET |
 | U+300C |「| LEFT CORNER BRACKET |
 | U+300D |」| RIGHT CORNER BRACKET |
 | U+25C7 |◇| WHITE DIAMOND |
 | U+2605 |★| BLACK STAR |
+| U+25D8 |◘| INVERSE BULLET |
 
 There's an usable website (of traditional Chinese) for you to check the character and its Unicode code point and also reversely: 
 [unicode-ascii-ansi](https://www.ifreesite.com/unicode-ascii-ansi.htm), alternatively (with many more output forms) see Mr. Ishida's [Unicode code converter](https://r12a.github.io/app-conversion/)
