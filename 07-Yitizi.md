@@ -25,6 +25,7 @@ Radical "冫"
 |況| U+6CC1 |况| U+51B5 |
 |湊| U+6C4A |凑| U+51D1 |
 |淒| U+6DD2 |凄| U+51C4 |
+|羡| U+7FA1 |羨| U+7FA8 |
 
 Radical "爲"
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -57,6 +58,14 @@ Radical "靑"
 |青| U+9752 |靑| U+9751 |
 |清| U+6E05 |淸| U+6DF8 |
 
+Radical "丷" and "八" ("曾" has the only code point: U+66FE)
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|尚| U+5C1A |尙| U+5C19 |
+|兑| U+5151 |兌| U+514C |
+|説| U+8AAC |說| U+8AAA |
+|閲| U+95B2 |閱| U+95B1 |
+
 Radical "幷" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
@@ -75,6 +84,7 @@ Different arrangements of radicals
 Change of radicals
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
+|聼| U+807C |聽| U+807D |
 |劫| U+52AB |刼| U+523C |
 |坳| U+5773 |㘭| U+362D |
 |效| U+6548 |効| U+52B9 |
@@ -97,6 +107,8 @@ Subtle difference of writing
 |教| U+6559 |敎| U+654E |
 |衛| U+885B |衞| U+885E |
 |内| U+5185 |內| U+5167 |
+|場| U+5834 |塲| U+5872 |
+|麽| U+9EBD |麼|U+9EBC |
 |舉| U+8209 |擧| U+64E7 |
 |舉| U+8209 |𦦙| U+26999 |
 |樓| U+6A13 |楼| U+697C |
