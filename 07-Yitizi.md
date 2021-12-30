@@ -174,11 +174,11 @@ Unusual variants (mostly appear in written forms)
 |孽| U+5B7D |孼| U+5B7C |
 
 Characters with "己", "已", or "巳"
-
-Please always input what is shown in the newspaper, even if it is a clear mistake in the sentence.
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |杞| U+675E |𣏌| U+233CC |
+
+The three characters "己", "已", or "巳" are always mixed up. For example, the character "已" may be mistakenly inserted as "巳", while "己" is input by "已". Please always type what is shown in the newspaper, even if it is an obvious mistake in the sentence.
 
 If you find more typical variants, please let us know, so we can expand this list.
 
