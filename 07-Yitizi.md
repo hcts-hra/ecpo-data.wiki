@@ -146,8 +146,16 @@ If you find more typical variants, please let us know, so we can expand this lis
 
 
 #### Traditional Chinese Characters & Simplified Chinese Characters
+##### Those with slight differences
 Some characters with slight differences between the simplified Chinese and traditional Chinese versions may be easily overlooked during the inputting and editing processes. Some of these characters are shown in the following tables for references.
-| Traditional Chinese character | TradChin code point | Simplified Chinese character | SimChin code point |
+| Traditional Chinese character | TradChin code point | Simplified Chinese character | SimpChin code point |
 |--|--|--|--|
 |內| U+5167 |内| U+5185 |
 |羨| U+7FA8 |羡| U+7FA1 |
+
+##### Those with entirely different components
+Some characters with entirely different components in the simplified Chinese and traditional Chinese versions are listed below for references.
+| Traditional Chinese character | TradChin code point | Simplified Chinese character | SimpChin code point |
+|--|--|--|--|
+|聽| U+807D |听| U+542C |
+|麼| U+9EBC |么| U+4E48 |
