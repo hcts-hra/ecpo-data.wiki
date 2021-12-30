@@ -145,7 +145,9 @@ Characters having "己", "已", or "巳" (Please always type what is shown in th
 If you find more typical variants, please let us know, so we can expand this list.
 
 ###  
+
 ### Traditional Chinese Characters & Simplified Chinese Characters
+
 #### Those with slight differences
 Some characters with slight differences between the simplified Chinese and traditional Chinese versions may be easily overlooked during the inputting and editing processes. Some of these characters are shown in the following tables for reference.
 | Traditional Chinese character | TradChin code point | Simplified Chinese character | SimpChin code point |
@@ -159,4 +161,4 @@ Some characters with entirely different components in the simplified Chinese and
 |--|--|--|--|
 |聽| U+807D |听| U+542C |
 |麼| U+9EBC |么*| U+4E48 |
-么 (U+4E48)* is also a traditional Chinese character that means "small" or "the youngest one".  
+*么 (U+4E48) is also a traditional Chinese character that means "small" or "the youngest one".  
