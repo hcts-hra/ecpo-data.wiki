@@ -32,16 +32,18 @@ Component "為"→"爲"
 |為| U+70BA |爲| U+7232 |
 |偽| U+507D |僞| U+50DE |
 
-Component "艮"→"皀"  (Note: "節" only has one code point.)
+Component "艮"→"皀"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |即| U+5373 |卽| U+537D |
-|節| U+7BC0 |||
+|節*| U+7BC0 |||
 |概| U+6982 |槪| U+69EA |
 |鄉| U+9109 |鄕| U+9115 |
 |暨| U+66A8 |曁| U+66C1 |
 
-Component "真"→"眞"  (Note: "直" only has one code point.)
+*Note: "節" only has one code point.
+
+Component "真"→"眞"  
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |真| U+771F |眞| U+771E |
@@ -49,8 +51,10 @@ Component "真"→"眞"  (Note: "直" only has one code point.)
 |慎| U+614E |愼| U+613C |
 |鎮| U+93AE |鎭| U+93AD |
 |顛| U+985B |顚| U+985A |
-|直| U+76F4 |||
+|直*| U+76F4 |||
 |值| U+503C |値| U+5024 |
+
+*Note: "直" only has one code point.
 
 Component "青"→"靑" 
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -58,14 +62,16 @@ Component "青"→"靑"
 |青| U+9752 |靑| U+9751 |
 |清| U+6E05 |淸| U+6DF8 |
 
-Component "丷" and "八"  (Note: "曾" only has one code point.)
+Component "丷" and "八"  
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |尚| U+5C1A |尙| U+5C19 |
 |兑| U+5151 |兌| U+514C |
 |説| U+8AAC |說| U+8AAA |
 |閲| U+95B2 |閱| U+95B1 |
-|曾| U+66FE |||
+|曾*| U+66FE |||
+
+*Note: "曾" only has one code point.
 
 Component "并"→"幷" 
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -93,12 +99,14 @@ Component "婁"→"娄"
 |樓| U+6A13 |楼| U+697C |
 |數| U+6578 |数| U+6570 |
 
-Component "亏"→"亐"/"于"  (Note: "虧" has only one code point.)
+Component "亏"→"亐"/"于"  
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |污| U+6C61 |汚| U+6C5A |
 |污| U+6C61 |汙| U+6C59 |
-|虧| U+8667 |||
+|虧*| U+8667 |||
+
+*Note: "虧" only has one code point.
 
 Different changes of radical "力"
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -140,9 +148,6 @@ Subtle differences in writing
 |款| U+6B3E |欵| U+6B35 |
 |隙| U+9699 |𨻶| U+28EF6 |
 |捏| U+634F |揑| U+63D1 |
-|爽| U+723D |𠁊| U+2004A |
-|藥| U+85E5 |薬| U+85AC |
-|孽| U+5B7D |孼| U+5B7C |
 
 With or without component "丶"
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -164,8 +169,12 @@ Unusual variants (mostly appear in written forms)
 |春| U+6625 |𣊨| U+232A8 |
 |風| U+98A8 |凮| U+51EE |
 |兒| U+5152 |児| U+5150 |
+|爽| U+723D |𠁊| U+2004A |
+|藥| U+85E5 |薬| U+85AC |
+|孽| U+5B7D |孼| U+5B7C |
 
-Characters having "己", "已", or "巳" (Please always type what is shown in the newspaper, even if it is a clear mistake in the sentence.)
+Characters having "己", "已", or "巳"
+Please always input what is shown in the newspaper, even if it is a clear mistake in the sentence.
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |杞| U+675E |𣏌| U+233CC |
@@ -191,4 +200,4 @@ Some characters with entirely different components in the simplified Chinese and
 |聽| U+807D |听| U+542C |
 |麼| U+9EBC |么*| U+4E48 |
 
-*么 (U+4E48) is also a traditional Chinese character that means "small" or "the youngest one".  
+*Note: 么 (U+4E48) is also a traditional Chinese character that means "small" or "the youngest one".  
