@@ -178,7 +178,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |只| U+53EA |祗| U+7957 |
 |夠| U+5920 |彀| U+5F40 |
 
-##### Unusual variants (mostly appear in written forms)
+##### Unusual variants (mostly appear in handwriting titles)
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |春| U+6625 |𣊨| U+232A8 |
@@ -194,7 +194,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |--|--|--|--|
 |杞| U+675E |𣏌| U+233CC |
 
-The three characters "己", "已", or "巳" are always mixed up. For example, the character "已" is often mistakenly inserted as "巳", while "己" is input by "已". Please type what is shown in the newspaper, even if it is an obvious mistake in the sentence.
+The three characters "己", "已", or "巳" are always mixed up. For example, the character "已" is often mistakenly inserted as "巳", while "己" is input as "已". Please type what is shown in the newspaper, even if it is an obvious mistake in the sentence.
 
 If you find more typical variants, please let us know, so we can expand this list.
 
