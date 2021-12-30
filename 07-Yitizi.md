@@ -173,7 +173,8 @@ Unusual variants (mostly appear in written forms)
 |藥| U+85E5 |薬| U+85AC |
 |孽| U+5B7D |孼| U+5B7C |
 
-Characters having "己", "已", or "巳"
+Characters with "己", "已", or "巳"
+
 Please always input what is shown in the newspaper, even if it is a clear mistake in the sentence.
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
