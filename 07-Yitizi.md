@@ -15,9 +15,9 @@ For some more background about character encoding in Unicode, see for example Ke
 
 #### Table of Variations
 
-A number of 異體字 *yitizi* appear regularly throughout the newspapers. In most cases, the modern character is incorrect. Therefore, please ALWAYS CHECK, if a Unicode code point exists for the variant form that was common in Republican China. Some examples:
+A number of 異體字 *yitizi* appear regularly throughout the newspapers. In most cases, the modern character is incorrect. Therefore, please ALWAYS CHECK, if a Unicode code point exists for the variant form that was common in Republican China. Some examples are shown below.
 
-Radical "冫" 
+Radical "氵"→"冫" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |決| U+6C7A |决| U+51B3 |
@@ -26,21 +26,22 @@ Radical "冫"
 |湊| U+6C4A |凑| U+51D1 |
 |淒| U+6DD2 |凄| U+51C4 |
 
-Radical "爲"
+Radical "為"→"爲"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |為| U+70BA |爲| U+7232 |
 |偽| U+507D |僞| U+50DE |
 
-Radical “皀”
+Radical "艮"→"皀" (Note: "節" has no variants)
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |即| U+5373 |卽| U+537D |
+|節| U+7BC0 |||
 |概| U+6982 |槪| U+69EA |
 |鄉| U+9109 |鄕| U+9115 |
 |暨| U+66A8 |曁| U+66C1 |
 
-Radical "眞" and "真" (Note: "直" itself has no variants)
+Radical "真"→"眞" (Note: "直" itself has no variants)
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |真| U+771F |眞| U+771E |
@@ -51,7 +52,7 @@ Radical "眞" and "真" (Note: "直" itself has no variants)
 |直| U+76F4 |||
 |值| U+503C |値| U+5024 |
 
-Radical "靑" 
+Radical "青"→"靑" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |青| U+9752 |靑| U+9751 |
@@ -65,13 +66,31 @@ Radical "丷" and "八" ("曾" has the only code point: U+66FE)
 |説| U+8AAC |說| U+8AAA |
 |閲| U+95B2 |閱| U+95B1 |
 
-Radical "幷" 
+Radical "并"→"幷" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |並| U+4E26 |并| U+5E76 |
 |并| U+5E76 |幷| U+5E77 |
 |屏| U+5C4F |屛| U+5C5B |
 |併| U+4F75 |倂| U+5002 |
+
+Radical "谷"→"去"
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|卻| U+537B |却| U+5374 |
+|腳| U+8173 |脚| U+811A |
+
+Radical "欶"→"敕"
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|嗽| U+55FD |𠻳| U+20EF3 |
+|樕| U+6A15 |𣙙| U+23659 |
+
+Radical "婁"→"娄"
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|樓| U+6A13 |楼| U+697C |
+|數| U+6578 |数| U+6570 |
 
 Different arrangements of radicals 
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -86,8 +105,6 @@ Change of radicals
 |劫| U+52AB |刼| U+523C |
 |坳| U+5773 |㘭| U+362D |
 |效| U+6548 |効| U+52B9 |
-|卻| U+537B |却| U+5374 |
-|腳| U+8173 |脚| U+811A |
 |卹| U+5379 |䘏| U+460F |
 |鋪| U+92EA |舖| U+8216 |
 |秘| U+79D8 |祕| U+7955 |
@@ -96,7 +113,7 @@ Change of radicals
 |蠔| U+8814 |𧐢| U+27422 |
 |脖| U+8116 |𩓐| U+294D0 |
 
-Subtle difference of writing
+Subtle differences in writing
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |告| U+544A |吿| U+543F |
@@ -107,11 +124,8 @@ Subtle difference of writing
 |場| U+5834 |塲| U+5872 |
 |舉| U+8209 |擧| U+64E7 |
 |舉| U+8209 |𦦙| U+26999 |
-|樓| U+6A13 |楼| U+697C |
 |幫| U+5E6B |帮| U+5E2E |
 |款| U+6B3E |欵| U+6B35 |
-|嗽| U+55FD |𠻳| U+20EF3 |
-|樕| U+6A15 |𣙙| U+23659 |
 |隙| U+9699 |𨻶| U+28EF6 |
 |捏| U+634F |揑| U+63D1 |
 |爽| U+723D |𠁊| U+2004A |
@@ -124,6 +138,7 @@ Difference of "丶"
 |廈| U+5EC8 |厦| U+53A6 |
 |纏| U+7E8F |纒| U+7E92 |
 |冤| U+51A4 |寃| U+5BC3 |
+|寫| U+5BEB |冩| U+51A9 |
 
 Difference of "亐"
 | modern character | mc code point | Republican China character | RepChin code point |
