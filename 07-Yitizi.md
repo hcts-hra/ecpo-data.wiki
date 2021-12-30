@@ -38,10 +38,11 @@ Component "艮" → "皀"
 |即| U+5373 |卽| U+537D |
 |節*| U+7BC0 |||
 |概| U+6982 |槪| U+69EA |
+|慨*| U+6168 |||
 |鄉| U+9109 |鄕| U+9115 |
 |暨| U+66A8 |曁| U+66C1 |
 
-*Note: "節" only has one code point.
+*Note: "節" and "慨" only have one code point.
 
 Component "真" → "眞"  
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -51,16 +52,25 @@ Component "真" → "眞"
 |慎| U+614E |愼| U+613C |
 |鎮| U+93AE |鎭| U+93AD |
 |顛| U+985B |顚| U+985A |
+|滇*| U+6EC7 |||
 |直*| U+76F4 |||
 |值| U+503C |値| U+5024 |
+|植*| U+690D |||
+|殖*| U+6B96 |||
+|置*| U+7F6E ​|||
 
-*Note: "直" only has one code point.
+*Note: "滇", "直", "植", "殖" and "置" only have one code point.
 
 Component "青" → "靑" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |青| U+9752 |靑| U+9751 |
 |清| U+6E05 |淸| U+6DF8 |
+|請*| U+8ACB |||
+|情*| U+60C5 |||
+|靜*| U+975C |||
+
+*Note: "請", "情" and "靜" only have one code point.
 
 Component "丷" → "八"  
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -80,6 +90,8 @@ Component "并" → "幷"
 |并| U+5E76 |幷| U+5E77 |
 |屏| U+5C4F |屛| U+5C5B |
 |併| U+4F75 |倂| U+5002 |
+|瓶| U+74F6 |甁| U+7501 |
+|研| U+7814 |硏| U+784F |
 
 Component "谷" → "去"
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -122,7 +134,7 @@ Different arrangements of components
 |群| U+7FA4 |羣| U+7FA3 |
 |啟| U+555F |啓| U+5553 |
 
-Change of radicals
+Change of radicals or components
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |卹| U+5379 |䘏| U+460F |
@@ -132,6 +144,7 @@ Change of radicals
 |熠| U+71A0 |𦒉| U+26489 |
 |蠔| U+8814 |𧐢| U+27422 |
 |脖| U+8116 |𩓐| U+294D0 |
+|穎| U+7A4E |潁| U+6F41 |
 
 Subtle differences in writing
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -148,6 +161,7 @@ Subtle differences in writing
 |款| U+6B3E |欵| U+6B35 |
 |隙| U+9699 |𨻶| U+28EF6 |
 |捏| U+634F |揑| U+63D1 |
+|廉| U+5EC9 |亷| U+4EB7 |
 
 With or without component "丶"
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -172,6 +186,7 @@ Unusual variants (mostly appear in written forms)
 |爽| U+723D |𠁊| U+2004A |
 |藥| U+85E5 |薬| U+85AC |
 |孽| U+5B7D |孼| U+5B7C |
+|法| U+6CD5 |㳒| U+3CD2 |
 
 Characters with "己", "已", or "巳"
 | modern character | mc code point | Republican China character | RepChin code point |
