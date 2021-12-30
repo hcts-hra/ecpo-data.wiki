@@ -91,7 +91,6 @@ Component "并" → "幷"
 |屏| U+5C4F |屛| U+5C5B |
 |併| U+4F75 |倂| U+5002 |
 |瓶| U+74F6 |甁| U+7501 |
-|研| U+7814 |硏| U+784F |
 
 Component "谷" → "去"
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -162,6 +161,7 @@ Subtle differences in writing
 |隙| U+9699 |𨻶| U+28EF6 |
 |捏| U+634F |揑| U+63D1 |
 |廉| U+5EC9 |亷| U+4EB7 |
+|專| U+5C08 |専| U+5C02 |
 
 With or without component "丶"
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -193,7 +193,7 @@ Characters with "己", "已", or "巳"
 |--|--|--|--|
 |杞| U+675E |𣏌| U+233CC |
 
-The three characters "己", "已", or "巳" are always mixed up. For example, the character "已" may be mistakenly inserted as "巳", while "己" is input by "已". Please always type what is shown in the newspaper, even if it is an obvious mistake in the sentence.
+The three characters "己", "已", or "巳" are always mixed up. For example, the character "已" is often mistakenly inserted as "巳", while "己" is input by "已". Please type what is shown in the newspaper, even if it is an obvious mistake in the sentence.
 
 If you find more typical variants, please let us know, so we can expand this list.
 
@@ -202,7 +202,7 @@ If you find more typical variants, please let us know, so we can expand this lis
 ### Traditional Chinese Characters & Simplified Chinese Characters
 
 #### Those with slight differences
-Some characters with slight differences between the simplified Chinese and traditional Chinese versions may be easily overlooked during the inputting and editing processes. Some of these characters are shown in the following tables for reference.
+Some characters with slight differences between the simplified Chinese and traditional Chinese versions may be easily overlooked during the typing and editing processes. Some of these characters are shown in the following tables for reference.
 | Traditional Chinese character | TradChin code point | Simplified Chinese character | SimpChin code point |
 |--|--|--|--|
 |內| U+5167 |内| U+5185 |
