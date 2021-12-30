@@ -1,5 +1,3 @@
-### Traditional Chinese Characters & Simplified Chinese Characters
-
 #### Those with slight differences
 Some characters with slight differences between the simplified Chinese and traditional Chinese versions may be easily overlooked during the typing and editing processes. Some of these characters are shown in the following tables for reference.
 | Traditional Chinese character | TradChin code point | Simplified Chinese character | SimpChin code point |
