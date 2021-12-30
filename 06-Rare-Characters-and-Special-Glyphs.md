@@ -1,10 +1,10 @@
 ### Quickreference
 There are a number of special characters used in *Jingbao* which are not immediately available on your keyboards.
-The general principle is to use double width character whenever these are available, whitespace where it is used to order the text should be ideographic (double width) not single:
+The general principle is to use double-width characters whenever these are available, whitespace where it is used to order the text should be ideographic (double width) not single:
 -    correct: `︖`
 -    false: `?`
 
-Here is a table for quick reference, or copy pasting. 
+Here is a table for quick reference, or copy-pasting. 
 
 | codepoint | character | name |
 |--|--|--|
@@ -29,11 +29,17 @@ Here is a table for quick reference, or copy pasting.
 | U+300F |』| RIGHT WHITE CORNER BRACKET |
 | U+300C |「| LEFT CORNER BRACKET |
 | U+300D |」| RIGHT CORNER BRACKET |
+| U+303B |〻| IDEOGRAPHIC ITERATION MARK |
 | U+25C7 |◇| WHITE DIAMOND |
 | U+2605 |★| BLACK STAR |
 | U+25D8 |◘| INVERSE BULLET |
+| U+29BF |⦿| CIRCLED BULLET |
+| U+25C9 |◉| FISHEYE |
+| U+4E8 |Ө| CYRILLIC CAPITAL LETTER BARRED O |
 
-There's an usable website (of traditional Chinese) for you to check the character and its Unicode code point and also reversely: 
+
+
+There's a usable website (of traditional Chinese) for you to check the character and its Unicode code point and also reversely: 
 [unicode-ascii-ansi](https://www.ifreesite.com/unicode-ascii-ansi.htm), alternatively (with many more output forms) see Mr. Ishida's [Unicode code converter](https://r12a.github.io/app-conversion/)
 
 
