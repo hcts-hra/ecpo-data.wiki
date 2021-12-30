@@ -17,7 +17,7 @@ For some more background about character encoding in Unicode, see for example Ke
 
 A number of 異體字 *yitizi* appear regularly throughout the newspapers. In most cases, the modern character is incorrect. Therefore, please ALWAYS CHECK, if a Unicode code point exists for the variant form that was common in Republican China. Some examples are shown below.
 
-Radical "氵"→"冫" 
+Radical "氵" → "冫" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |決| U+6C7A |决| U+51B3 |
@@ -26,13 +26,13 @@ Radical "氵"→"冫"
 |湊| U+6C4A |凑| U+51D1 |
 |淒| U+6DD2 |凄| U+51C4 |
 
-Component "為"→"爲"
+Component "為" → "爲"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |為| U+70BA |爲| U+7232 |
 |偽| U+507D |僞| U+50DE |
 
-Component "艮"→"皀"
+Component "艮" → "皀"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |即| U+5373 |卽| U+537D |
@@ -43,7 +43,7 @@ Component "艮"→"皀"
 
 *Note: "節" only has one code point.
 
-Component "真"→"眞"  
+Component "真" → "眞"  
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |真| U+771F |眞| U+771E |
@@ -56,13 +56,13 @@ Component "真"→"眞"
 
 *Note: "直" only has one code point.
 
-Component "青"→"靑" 
+Component "青" → "靑" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |青| U+9752 |靑| U+9751 |
 |清| U+6E05 |淸| U+6DF8 |
 
-Component "丷" and "八"  
+Component "丷" → "八"  
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |尚| U+5C1A |尙| U+5C19 |
@@ -73,7 +73,7 @@ Component "丷" and "八"
 
 *Note: "曾" only has one code point.
 
-Component "并"→"幷" 
+Component "并" → "幷" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |並| U+4E26 |并| U+5E76 |
@@ -81,25 +81,25 @@ Component "并"→"幷"
 |屏| U+5C4F |屛| U+5C5B |
 |併| U+4F75 |倂| U+5002 |
 
-Component "谷"→"去"
+Component "谷" → "去"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |卻| U+537B |却| U+5374 |
 |腳| U+8173 |脚| U+811A |
 
-Component "欶"→"敕"
+Component "欶" → "敕"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |嗽| U+55FD |𠻳| U+20EF3 |
 |樕| U+6A15 |𣙙| U+23659 |
 
-Component "婁"→"娄"
+Component "婁" → "娄"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |樓| U+6A13 |楼| U+697C |
 |數| U+6578 |数| U+6570 |
 
-Component "亏"→"亐"/"于"  
+Component "亏" → "亐"/"于"  
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |污| U+6C61 |汚| U+6C5A |
