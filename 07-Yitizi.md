@@ -17,7 +17,7 @@ For some more background about character encoding in Unicode, see for example Ke
 
 A number of 異體字 *yitizi* appear regularly throughout the newspapers. In most cases, the modern character is incorrect. Therefore, please ALWAYS CHECK, if a Unicode code point exists for the variant form that was common in Republican China. Some examples are shown below.
 
-#####Radical "氵" → "冫" 
+##### Radical "氵" → "冫" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |決| U+6C7A |决| U+51B3 |
