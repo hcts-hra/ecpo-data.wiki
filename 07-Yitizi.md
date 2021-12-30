@@ -72,7 +72,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 
 *Note: "請", "情" and "靜" only have one code point.
 
-Component "丷" → "八"  
+##### Component "丷" → "八"  
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |尚| U+5C1A |尙| U+5C19 |
@@ -84,7 +84,7 @@ Component "丷" → "八"
 
 *Note: "曾" only has one code point.
 
-Component "并" → "幷" 
+##### Component "并" → "幷" 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |並| U+4E26 |并| U+5E76 |
@@ -93,25 +93,25 @@ Component "并" → "幷"
 |併| U+4F75 |倂| U+5002 |
 |瓶| U+74F6 |甁| U+7501 |
 
-Component "谷" → "去"
+##### Component "谷" → "去"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |卻| U+537B |却| U+5374 |
 |腳| U+8173 |脚| U+811A |
 
-Component "欶" → "敕"
+##### Component "欶" → "敕"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |嗽| U+55FD |𠻳| U+20EF3 |
 |樕| U+6A15 |𣙙| U+23659 |
 
-Component "婁" → "娄"
+##### Component "婁" → "娄"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |樓| U+6A13 |楼| U+697C |
 |數| U+6578 |数| U+6570 |
 
-Component "亏" → "亐"/"于"  
+##### Component "亏" → "亐"/"于"  
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |污| U+6C61 |汚| U+6C5A |
@@ -120,21 +120,21 @@ Component "亏" → "亐"/"于"
 
 *Note: "虧" only has one code point.
 
-Different changes of radical "力"
+##### Different changes of radical "力"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |劫| U+52AB |刼| U+523C |
 |坳| U+5773 |㘭| U+362D |
 |效| U+6548 |効| U+52B9 |
 
-Different arrangements of components 
+##### Different arrangements of components 
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |夠| U+5920 |够| U+591F |
 |群| U+7FA4 |羣| U+7FA3 |
 |啟| U+555F |啓| U+5553 |
 
-Change of radicals or components
+##### Change of radicals or components
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |卹| U+5379 |䘏| U+460F |
@@ -146,7 +146,7 @@ Change of radicals or components
 |脖| U+8116 |𩓐| U+294D0 |
 |穎| U+7A4E |潁| U+6F41 |
 
-Subtle differences in writing
+##### Subtle differences in writing
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |告| U+544A |吿| U+543F |
@@ -164,7 +164,7 @@ Subtle differences in writing
 |廉| U+5EC9 |亷| U+4EB7 |
 |專| U+5C08 |専| U+5C02 |
 
-With or without component "丶"
+##### With or without component "丶"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |廈| U+5EC8 |厦| U+53A6 |
@@ -172,13 +172,13 @@ With or without component "丶"
 |冤| U+51A4 |寃| U+5BC3 |
 |寫| U+5BEB |冩| U+51A9 |
 
-Different characters
+##### Different characters
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |只| U+53EA |祗| U+7957 |
 |夠| U+5920 |彀| U+5F40 |
 
-Unusual variants (mostly appear in written forms)
+##### Unusual variants (mostly appear in written forms)
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |春| U+6625 |𣊨| U+232A8 |
@@ -189,7 +189,7 @@ Unusual variants (mostly appear in written forms)
 |孽| U+5B7D |孼| U+5B7C |
 |法| U+6CD5 |㳒| U+3CD2 |
 
-Characters with "己", "已", or "巳"
+##### Characters with "己", "已", or "巳"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |杞| U+675E |𣏌| U+233CC |
