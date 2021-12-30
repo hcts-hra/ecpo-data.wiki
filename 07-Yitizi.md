@@ -161,4 +161,5 @@ Some characters with entirely different components in the simplified Chinese and
 |--|--|--|--|
 |聽| U+807D |听| U+542C |
 |麼| U+9EBC |么*| U+4E48 |
+
 *么 (U+4E48) is also a traditional Chinese character that means "small" or "the youngest one".  
