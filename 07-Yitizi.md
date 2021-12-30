@@ -1,21 +1,21 @@
 ### 異體字 Yi ti zi (variant characters)
 
 #### Introduction
-At the moment, we record characters as they occur in the source with their respective unicode codepoint. In a number of cases, these characters are less commonly used today. We therefore decided to document all the variants we use. Mapping the modern characters to their Republican china counterpart will also be essential for the functionality of the full text search. 
+At the moment, we record characters as they occur in the source with their respective Unicode codepoint. In a number of cases, these characters are less commonly used today. Therefore, we decided to document all the variants we use. Mapping the modern characters to their Republican china counterpart will also be essential for the functionality of the full-text search. 
 
 ####  Regulations of Typing 
 ##### Variants of glyphs  and code points
-The Unicode standard is not fully consistent in its encoding of characters. For example, in our sources, the character 靑 (U+9751) is used instead of 青 (U+9752), or  淸 (U+6DF8) instead of 清 (U+6E05). However, other characters with 靑/青 as component, like 請 (U+8ACB), 情 (U+60C5), or 靜 (U+975C) are only encoded with one code point. In these cases, different fonts may render the characters with other glyphs. In other cases, the variants were encoded with individual code points, like 値 (U+5024) -which is used in our material- and 值 (U+503C), whereas for 直 (U+76F4) this is not the case. 
+The Unicode standard is not fully consistent in its encoding of characters. For example, in our sources, the character 靑 (U+9751) is used instead of 青 (U+9752), or 淸 (U+6DF8) instead of 清 (U+6E05). However, other characters with 靑/青 as a component, like 請 (U+8ACB), 情 (U+60C5), or 靜 (U+975C) are only encoded with one code point. In these cases, different fonts may render the characters with other glyphs. In other cases, the variants were encoded with individual code points, like 値 (U+5024) -which is used in our material- and 值 (U+503C), whereas for 直 (U+76F4) this is not the case. 
 
 ##### Avoid using "CJK Compatibility Ideographs block"
 To limit the confusion, we decided to always use the most accurate code point, except for the special Unicode "CJK Compatibility Ideographs block" (U+F900...U+FAFF). So we will use 令 (U+4EE4) instead of 令 (U+F9A8), because it is part of the Compatibility Ideographs block, even though the latter might visually appear more accurate.  
 
 #### More References
-For some more background about character encoding in Unicode, see for example Ken Lunde's "[CJKV Information Processing: Chinese, Japanese, Korean & Vietnamese Computing](https://learning.oreilly.com/library/view/cjkv-information-processing/9780596156114/),"  O'Reilly: 2008 (2nd ed.).  There is also a section in the Unicode FAQ about this subject: [Unicode FAQ #3: If the character shapes are different in different parts of East Asia, why were the characters unified?](https://www.unicode.org/faq/han_cjk.html#3). If you're looking for  fonts covering many of the different Asian characters including regional glyph variants, a good starting point is the [List of CJK fonts](https://en.wikipedia.org/wiki/List_of_CJK_fonts) on Wikipedia.
+For some more background about character encoding in Unicode, see for example Ken Lunde's "[CJKV Information Processing: Chinese, Japanese, Korean & Vietnamese Computing](https://learning.oreilly.com/library/view/cjkv-information-processing/9780596156114/),"  O'Reilly: 2008 (2nd ed.).  There is also a section in the Unicode FAQ about this subject: [Unicode FAQ #3: If the character shapes are different in different parts of East Asia, why were the characters unified?](https://www.unicode.org/faq/han_cjk.html#3). If you're looking for fonts covering many of the different Asian characters including regional glyph variants, a good starting point is the [List of CJK fonts](https://en.wikipedia.org/wiki/List_of_CJK_fonts) on Wikipedia.
 
 #### Table of Variations
 
-A number of 異體字 *yitizi* appear regularly throughout the newspapers. In most cases, the modern character is incorrect. Therefore, please ALWAYS CHECK, if a Unicode code point  exists for the variant for m that was common in Republican China. Some examples:
+A number of 異體字 *yitizi* appear regularly throughout the newspapers. In most cases, the modern character is incorrect. Therefore, please ALWAYS CHECK, if a Unicode code point exists for the variant form that was common in Republican China. Some examples:
 
 Radical "冫" 
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -25,7 +25,6 @@ Radical "冫"
 |況| U+6CC1 |况| U+51B5 |
 |湊| U+6C4A |凑| U+51D1 |
 |淒| U+6DD2 |凄| U+51C4 |
-|羡| U+7FA1 |羨| U+7FA8 |
 
 Radical "爲"
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -84,7 +83,6 @@ Different arrangements of radicals
 Change of radicals
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
-|聼| U+807C |聽| U+807D |
 |劫| U+52AB |刼| U+523C |
 |坳| U+5773 |㘭| U+362D |
 |效| U+6548 |効| U+52B9 |
@@ -106,9 +104,7 @@ Subtle difference of writing
 |回| U+56DE |囘| U+56D8 |
 |教| U+6559 |敎| U+654E |
 |衛| U+885B |衞| U+885E |
-|内| U+5185 |內| U+5167 |
 |場| U+5834 |塲| U+5872 |
-|麽| U+9EBD |麼|U+9EBC |
 |舉| U+8209 |擧| U+64E7 |
 |舉| U+8209 |𦦙| U+26999 |
 |樓| U+6A13 |楼| U+697C |
@@ -147,3 +143,11 @@ Characters having "己", "已", or "巳" (Please always type what is shown in th
 |杞| U+675E |𣏌| U+233CC |
 
 If you find more typical variants, please let us know, so we can expand this list.
+
+
+#### Traditional Chinese Characters & Simplified Chinese Characters
+Some characters with slight differences between the simplified Chinese and traditional Chinese versions may be easily overlooked during the inputting and editing processes. Some of these characters are shown in the following tables for references.
+| Traditional Chinese character | TradChin code point | Simplified Chinese character | SimChin code point |
+|--|--|--|--|
+|內| U+5167 |内| U+5185 |
+|羨| U+7FA8 |羡| U+7FA1 |
