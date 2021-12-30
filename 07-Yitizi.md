@@ -144,7 +144,7 @@ Characters having "己", "已", or "巳" (Please always type what is shown in th
 
 If you find more typical variants, please let us know, so we can expand this list.
 
-###  
+###  　　
 
 ### Traditional Chinese Characters & Simplified Chinese Characters
 
