@@ -33,6 +33,7 @@ Here is a table for quick reference, or copy-pasting.
 | U+25C7 |◇| WHITE DIAMOND |
 | U+2605 |★| BLACK STAR |
 | U+25D8 |◘| INVERSE BULLET |
+| U+23FA |●| BLACK CIRCLE |
 | U+29BF |⦿| CIRCLED BULLET |
 | U+25C9 |◉| FISHEYE |
 | U+4E8 |Ө| CYRILLIC CAPITAL LETTER BARRED O |
