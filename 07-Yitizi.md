@@ -36,6 +36,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
 |即| U+5373 |卽| U+537D |
+|既| U+65E2 |旣| U+65E3 |
 |節*| U+7BC0 |||
 |概| U+6982 |槪| U+69EA |
 |慨*| U+6168 |||
