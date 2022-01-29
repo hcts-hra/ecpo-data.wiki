@@ -93,6 +93,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |屏| U+5C4F |屛| U+5C5B |
 |併| U+4F75 |倂| U+5002 |
 |瓶| U+74F6 |甁| U+7501 |
+|研| U+7814 |硏| U+784F |
 
 ##### Component "谷" → "去"
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -146,6 +147,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |蠔| U+8814 |𧐢| U+27422 |
 |脖| U+8116 |𩓐| U+294D0 |
 |穎| U+7A4E |潁| U+6F41 |
+|迴| U+8FF4 |廻| U+5EFB |
 
 ##### Subtle differences in writing
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -164,6 +166,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |捏| U+634F |揑| U+63D1 |
 |廉| U+5EC9 |亷| U+4EB7 |
 |專| U+5C08 |専| U+5C02 |
+|敘| U+6558 |叙| U+53D9 |
 
 ##### With or without component "丶"
 | modern character | mc code point | Republican China character | RepChin code point |
