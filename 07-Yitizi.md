@@ -55,13 +55,14 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |鎮| U+93AE |鎭| U+93AD |
 |顛| U+985B |顚| U+985A |
 |滇*| U+6EC7 |||
+|瞋*| U+778B |||
 |直*| U+76F4 |||
 |值| U+503C |値| U+5024 |
 |植*| U+690D |||
 |殖*| U+6B96 |||
 |置*| U+7F6E ​|||
 
-*Note: "滇", "直", "植", "殖" and "置" only have one code point.
+*Note: "滇", "瞋", "直", "植", "殖" and "置" only have one code point.
 
 ##### Component "青" → "靑" 
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -158,6 +159,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |脖| U+8116 |𩓐| U+294D0 |
 |穎| U+7A4E |潁| U+6F41 |
 |迴| U+8FF4 |廻| U+5EFB |
+|婿| U+5A7F |壻| U+58FB |
 
 ##### Subtle differences in writing
 | modern character | mc code point | Republican China character | RepChin code point |
