@@ -84,8 +84,9 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |脱| U+8131 |脫| U+812B |
 |閲| U+95B2 |閱| U+95B1 |
 |曾*| U+66FE |||
+|益*| U+76CA |||
 
-*Note: "曾" only has one code point.
+*Note: "曾" and "益" only have one code point.
 
 ##### Component "并" → "幷" 
 | modern character | mc code point | Republican China character | RepChin code point |
