@@ -192,6 +192,8 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |藥| U+85E5 |薬| U+85AC |
 |孽| U+5B7D |孼| U+5B7C |
 |法| U+6CD5 |㳒| U+3CD2 |
+|屬| U+5C6C |属| U+5C5E |
+|陰| U+9670 |隂| U+9682 |
 
 ##### Characters with "己", "已", or "巳"
 | modern character | mc code point | Republican China character | RepChin code point |
