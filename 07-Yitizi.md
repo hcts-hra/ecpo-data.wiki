@@ -102,6 +102,15 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |卻| U+537B |却| U+5374 |
 |腳| U+8173 |脚| U+811A |
 
+##### Component "強" → "强"
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|強| U+5F37 |强| U+5F3A |
+|漒*| U+6F12 |||
+|鏹*| U+93F9 |||
+
+*Note: "漒" and "鏹" only have one code point.
+
 ##### Component "欶" → "敕"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
