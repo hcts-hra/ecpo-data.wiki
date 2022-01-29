@@ -40,10 +40,11 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |節*| U+7BC0 |||
 |概| U+6982 |槪| U+69EA |
 |慨*| U+6168 |||
-|鄉| U+9109 |鄕| U+9115 |
 |暨| U+66A8 |曁| U+66C1 |
+|鄉| U+9109 |鄕| U+9115 |
+|嚮*| U+56AE |||
 
-*Note: "節" and "慨" only have one code point.
+*Note: "節", "慨" and "嚮" only have one code point.
 
 ##### Component "真" → "眞"  
 | modern character | mc code point | Republican China character | RepChin code point |
