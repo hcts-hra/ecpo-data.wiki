@@ -71,9 +71,10 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |清| U+6E05 |淸| U+6DF8 |
 |請*| U+8ACB |||
 |情*| U+60C5 |||
+|猜*| U+731C |||
 |靜*| U+975C |||
 
-*Note: "請", "情" and "靜" only have one code point.
+*Note: "請", "猜", "情" and "靜" only have one code point.
 
 ##### Component "丷" → "八"  
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -113,6 +114,12 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 
 *Note: "漒" and "鏹" only have one code point.
 
+##### Radical "卩" → "阝" / "阝" → "卩"
+| modern character | mc code point | Republican China character | RepChin code point |
+|--|--|--|--|
+|卹| U+5379 |䘏| U+460F |
+|邵| U+90B5 |卲| U+5372 |
+
 ##### Component "欶" → "敕"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
@@ -151,7 +158,6 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 ##### Change of radicals or components
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
-|卹| U+5379 |䘏| U+460F |
 |鋪| U+92EA |舖| U+8216 |
 |秘| U+79D8 |祕| U+7955 |
 |耽| U+803D |躭| U+8EAD |
@@ -161,6 +167,8 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |穎| U+7A4E |潁| U+6F41 |
 |迴| U+8FF4 |廻| U+5EFB |
 |婿| U+5A7F |壻| U+58FB |
+|覓| U+8993 |覔| U+8994 |
+|災| U+707D |灾| U+707E |
 
 ##### Subtle differences in writing
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -207,6 +215,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |法| U+6CD5 |㳒| U+3CD2 |
 |屬| U+5C6C |属| U+5C5E |
 |陰| U+9670 |隂| U+9682 |
+|話| U+8A71 |䛡| U+46E1 |
 
 ##### Characters with "己", "已", or "巳"
 | modern character | mc code point | Republican China character | RepChin code point |
