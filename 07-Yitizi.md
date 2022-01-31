@@ -143,7 +143,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |效| U+6548 |効| U+52B9 |
 |劭| U+52AD |卲*| U+5372 |
 
-*Note: "卲" and "邵" (U+90B5) are two different characters. "卲/劭" means "good and noble", while "邵" is a surname.
+*Note: "卲" and "邵" (U+90B5) are two different characters. "卲/劭" means "excellent and noble", while "邵" is a surname.
 
 ##### Different arrangements of components 
 | modern character | mc code point | Republican China character | RepChin code point |
