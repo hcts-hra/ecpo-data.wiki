@@ -114,12 +114,6 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 
 *Note: "漒" and "鏹" only have one code point.
 
-##### Radical "卩" → "阝" / "阝" → "卩"
-| modern character | mc code point | Republican China character | RepChin code point |
-|--|--|--|--|
-|卹| U+5379 |䘏| U+460F |
-|邵| U+90B5 |卲| U+5372 |
-
 ##### Component "欶" → "敕"
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
@@ -147,6 +141,9 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 |劫| U+52AB |刼| U+523C |
 |坳| U+5773 |㘭| U+362D |
 |效| U+6548 |効| U+52B9 |
+|劭| U+52AD |卲*| U+5372 |
+
+*Note: "卲" and "邵" (U+90B5) are two different characters.
 
 ##### Different arrangements of components 
 | modern character | mc code point | Republican China character | RepChin code point |
@@ -158,6 +155,7 @@ A number of 異體字 *yitizi* appear regularly throughout the newspapers. In mo
 ##### Change of radicals or components
 | modern character | mc code point | Republican China character | RepChin code point |
 |--|--|--|--|
+|卹| U+5379 |䘏| U+460F |
 |鋪| U+92EA |舖| U+8216 |
 |秘| U+79D8 |祕| U+7955 |
 |耽| U+803D |躭| U+8EAD |
