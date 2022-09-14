@@ -100,28 +100,28 @@ The following example encodes the header of [this issue](https://kjc-sv034.kjc.u
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/exc-asia-and-europe/ecpo/master/ecpo.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/hcts-hra/ecpo/master/ecpo.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <!DOCTYPE ecpo [
     <!ENTITY gaiji "&#xe111;">
 ]>
-<fold xml:id="jb_3798_1939-04-24_0001+0004">
+<fold xml:id="jb_3798_1939-04-24_0001to0004">
     <!-- … start recto page   -->
     <div type="page" page="recto" n="1">
         <div type="head" dir="rtl" mode="horizontal-tb">
-            <div>
+            <p>
                 晶報<lb/>
-            </div>
-            <div dir="ltr" mode="horizontal-tb">
+            </p>    
+            <p dir="ltr" mode="horizontal-tb">
                 The Crystal<lb/>
                 發行人 A. L. Teodoro<lb/>
-            </div>
-            <div>
+            </p>
+            <p>
                 館址漢口路二九九號　電話九三四二八<lb/>
                 中華郵政特准掛號立券按照總包優益寄送之報紙<lb/>
                 ◀公共租界工部局登記證Ｃ字廿四號▶<lb/> 
                 ◀第三千七百九十六號▶<lb/>
                 中華民國貳拾捌年四月廿二日　星期六　今日兩全張售國幣貳分四厘　本報創刊於民國八年三月三日<lb/>
-            </div>
+            </p>
             <!--  …  -->
         </div>
         <!--  …  -->
