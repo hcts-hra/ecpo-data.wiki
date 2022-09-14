@@ -167,7 +167,7 @@ outer margin
 <pb/>
 ```
 
-```
+```xml
 <fold xml:id="jb_3798_1939-04-24_0001+0004">
     <!-- … start recto page   -->
     <div type="page" page="recto" n="1">
@@ -194,7 +194,7 @@ outer margin
 central fold
 ```
 
-```
+```xml
 <fold xml:id="jb_3798_1939-04-24_0001+0004">
     <!-- … start recto page   -->
 	    <!--  …  -->
@@ -230,7 +230,7 @@ outer margin
 central fold
 ```
 
-```
+```xml
 <fold xml:id="jb_3795_1939-04-21_0002+0003">
     <!-- start verso page   -->
     <div type="page" page="verso" n="2">
@@ -263,7 +263,7 @@ outer margin
 <pb/>
 ```
 
-```
+```xml
 <fold xml:id="jb_3795_1939-04-21_0002+0003">
     <!-- start verso page   -->
     	<!--  …  -->
