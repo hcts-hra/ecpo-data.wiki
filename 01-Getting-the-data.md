@@ -2,7 +2,7 @@ Now that you have successfully installed git/gitHub its time to download the dat
 
 ### Make sure you are are in sync
 Before doing anything it is important that you make sure that the data on your computer is up-to-date with that of everybody else. 
-*   open your github application and select the ``ECPO`` repo 
+*   open your github application and select the `hcts-hra/ecpo-data` repo 
 *   press "fetch"
     *   This will inform you if there are changes on GitHub that are no on your harddrive
     *   If there were, and the button changes to pull, click "pull"
